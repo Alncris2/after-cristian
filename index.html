@@ -130,15 +130,16 @@ a{color:inherit}
 .bar li{display:flex;gap:10px;align-items:baseline}
 .bar li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--pk);transform:translateY(-2px)}
 .bar .row{display:flex;flex-wrap:wrap;gap:8px 24px}
+.bar .cold{margin:0;padding-top:10px;border-top:1px dashed #ffffff33;font-size:13px;color:#d9c9ff;display:flex;gap:8px;align-items:center}
+.bar .cold svg{flex:none;width:16px;height:16px}
 @media(max-width:480px){.bar{grid-template-columns:1fr}.bar .tag{padding:12px}}
 </style>
 <section class="bar">
   <div class="tag disp">Open<br>bar</div>
   <div class="body">
     <div class="row">
-      <h3 class="disp">Chopp liberado<small>desde as 14h</small></h3>
-      <h3 class="disp">Drinks<small>das 15h às 20h</small></h3>
-      <h3 class="disp">Água, suco e refri<small>água com e sem gás, a festa toda</small></h3>
+      <h3 class="disp">Chopp Pilsen liberado<small>desde as 14h</small></h3>
+      <h3 class="disp">Drinks com bartender<small>das 15h às 20h</small></h3>
     </div>
     <ul>
       <li>Caipirinha de limão e de abacaxi</li>
@@ -146,6 +147,8 @@ a{color:inherit}
       <li>Piña Colada</li>
       <li>Batida de morango com vinho</li>
     </ul>
+    <h3 class="disp">Sem álcool<small>refrigerantes e sucos, a festa toda</small></h3>
+    <p class="cold"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 4l3 2 3-2M9 20l3-2 3 2"/></svg>Freezer disponível para manter as bebidas geladinhas!</p>
   </div>
 </section>
 
@@ -153,7 +156,11 @@ a{color:inherit}
 .duo{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px;margin:14px clamp(16px,4vw,32px) 0}
 .food{background:var(--paper);color:var(--ink);border-radius:18px;padding:18px 20px}
 .food h3{margin:0 0 8px;font-size:26px}
-.food ul{margin:0;padding-left:18px}
+.food ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.food li{background:#21102F12;border-radius:99px;padding:3px 12px;font-weight:600;font-size:15px}
+.gourmet{margin:0 0 12px;background:var(--ink);color:var(--wh);border-radius:12px;padding:10px 14px;box-shadow:4px 4px 0 var(--pk)}
+.gourmet small{display:block;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--pk)}
+.gourmet b{display:block;font-size:20px;line-height:1.05;margin-top:2px}
 .ticket{position:relative;background:var(--pk);border-radius:14px;padding:16px;text-align:center;display:grid;place-content:center;
   -webkit-mask:radial-gradient(circle at 0 50%,#0000 12px,#000 13px) left/51% 100% no-repeat,radial-gradient(circle at 100% 50%,#0000 12px,#000 13px) right/51% 100% no-repeat;
   mask:radial-gradient(circle at 0 50%,#0000 12px,#000 13px) left/51% 100% no-repeat,radial-gradient(circle at 100% 50%,#0000 12px,#000 13px) right/51% 100% no-repeat}
@@ -165,7 +172,8 @@ a{color:inherit}
 <section class="duo">
   <div class="food">
     <h3 class="disp">Comida inclusa</h3>
-    <ul><li>Salgados variados</li><li>Petiscos de boteco</li><li>Bolo de aniversário</li></ul>
+    <div class="gourmet"><small>Estação gourmet</small><b class="disp">Mini hambúrgueres</b><b class="disp">Mini pizzas</b></div>
+    <ul><li>Salgadinhos variados</li><li>Tortas doces</li><li>Pipoca</li><li>Algodão-doce</li><li>Bolo de aniversário</li></ul>
   </div>
   <a class="ticket" href="#pix" style="text-decoration:none">
     <small>Contribuição</small>
@@ -242,7 +250,7 @@ $("mapTop").href = "https://www.google.com/maps/search/?api=1&query=" + q;
 $("waze").href = "https://waze.com/ul?q=" + q + "&navigate=yes";
 
 const title = "After Cristian — Aniversário do Alan";
-const details = "Chopp liberado, drinks das 15h às 20h, água com e sem gás, suco, refrigerante e comida inclusa. Contribuição: R$ 50 por pessoa via Pix.";
+const details = "Chopp Pilsen liberado, drinks com bartender das 15h às 20h, refrigerantes e sucos. Comida inclusa: estação gourmet (mini hambúrgueres e mini pizzas), salgadinhos, tortas doces, pipoca e algodão-doce. Contribuição: R$ 50 por pessoa via Pix.";
 $("gcal").href = "https://calendar.google.com/calendar/render?action=TEMPLATE"
   + "&text=" + encodeURIComponent(title)
   + "&dates=20261226T170000Z/20261227T030000Z"
