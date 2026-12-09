@@ -32,7 +32,7 @@
    PICTURE: caneca de chopp + taça de drink em formas chapadas, com sombra deslocada.
    COLOUR and TYPE: roxo-escuro de fundo, roxo elétrico, rosa e branco; Archivo largo itálico + marcador à mão no risco.
    LAYOUT: um cartaz vertical único, centralizado; abaixo dele os botões que funcionam. */
-:root{color-scheme:dark;--bg:#21102F;--vio:#5B08E8;--pk:#FF167A;--wh:#FDFEFF;--ink:#21102F;--paper:#F6EEDD}
+:root{color-scheme:dark;--bg:#21102F;--vio:#5B08E8;--pk:#FF167A;--pk-d:#DE0068;--wh:#FDFEFF;--ink:#21102F;--paper:#F6EEDD}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:#140a1e;color:var(--wh);font:16px/1.5 "Archivo",system-ui,sans-serif;font-stretch:100%;overflow-x:clip;padding:clamp(12px,3vw,40px) 12px 48px}
 a{color:inherit}
@@ -124,8 +124,8 @@ a{color:inherit}
 .bar{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0;margin:24px clamp(16px,4vw,32px) 0;border:2px solid var(--wh);border-radius:18px;overflow:hidden}
 .bar .tag{background:var(--pk);display:grid;place-items:center;padding:18px 20px;font-size:clamp(38px,9vw,56px);text-align:center}
 .bar .body{padding:18px 20px;display:grid;gap:12px}
-.bar h3{margin:0;font-size:22px}
-.bar h3 small{display:block;font-style:normal;font-weight:600;font-size:13px;text-transform:none;color:#d9c9ff;letter-spacing:0}
+.bar h2{margin:0;font-size:22px}
+.bar h2 small{display:block;font-style:normal;font-weight:600;font-size:13px;text-transform:none;color:#d9c9ff;letter-spacing:0}
 .bar ul{margin:0;padding:0;list-style:none;display:grid;gap:4px}
 .bar li{display:flex;gap:10px;align-items:baseline}
 .bar li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--pk);transform:translateY(-2px)}
@@ -138,8 +138,8 @@ a{color:inherit}
   <div class="tag disp">Open<br>bar</div>
   <div class="body">
     <div class="row">
-      <h3 class="disp">Chopp Pilsen liberado<small>desde as 14h</small></h3>
-      <h3 class="disp">Drinks com bartender<small>das 15h às 20h</small></h3>
+      <h2 class="disp">Chopp Pilsen liberado<small>desde as 14h</small></h2>
+      <h2 class="disp">Drinks com bartender<small>das 15h às 20h</small></h2>
     </div>
     <ul>
       <li>Caipirinha de limão e de abacaxi</li>
@@ -147,7 +147,7 @@ a{color:inherit}
       <li>Piña Colada</li>
       <li>Batida de morango com vinho</li>
     </ul>
-    <h3 class="disp">Sem álcool<small>refrigerantes e sucos, a festa toda</small></h3>
+    <h2 class="disp">Sem álcool<small>refrigerantes e sucos, a festa toda</small></h2>
     <p class="cold"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 4l3 2 3-2M9 20l3-2 3 2"/></svg>Freezer disponível para manter as bebidas geladinhas!</p>
   </div>
 </section>
@@ -155,13 +155,13 @@ a{color:inherit}
 <style>
 .duo{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px;margin:14px clamp(16px,4vw,32px) 0}
 .food{background:var(--paper);color:var(--ink);border-radius:18px;padding:18px 20px}
-.food h3{margin:0 0 8px;font-size:26px}
+.food h2{margin:0 0 8px;font-size:26px}
 .food ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
 .food li{background:#21102F12;border-radius:99px;padding:3px 12px;font-weight:600;font-size:15px}
 .gourmet{margin:0 0 12px;background:var(--ink);color:var(--wh);border-radius:12px;padding:10px 14px;box-shadow:4px 4px 0 var(--pk)}
 .gourmet small{display:block;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--pk)}
 .gourmet b{display:block;font-size:20px;line-height:1.05;margin-top:2px}
-.ticket{position:relative;background:var(--pk);border-radius:14px;padding:16px;text-align:center;display:grid;place-content:center;
+.ticket{position:relative;background:var(--pk-d);border-radius:14px;padding:16px;text-align:center;display:grid;place-content:center;
   -webkit-mask:radial-gradient(circle at 0 50%,#0000 12px,#000 13px) left/51% 100% no-repeat,radial-gradient(circle at 100% 50%,#0000 12px,#000 13px) right/51% 100% no-repeat;
   mask:radial-gradient(circle at 0 50%,#0000 12px,#000 13px) left/51% 100% no-repeat,radial-gradient(circle at 100% 50%,#0000 12px,#000 13px) right/51% 100% no-repeat}
 .ticket small{font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.04em}
@@ -171,7 +171,7 @@ a{color:inherit}
 </style>
 <section class="duo">
   <div class="food">
-    <h3 class="disp">Comida inclusa</h3>
+    <h2 class="disp">Comida inclusa</h2>
     <div class="gourmet"><small>Estação gourmet</small><b class="disp">Mini hambúrgueres</b><b class="disp">Mini pizzas</b></div>
     <ul><li>Salgadinhos variados</li><li>Tortas doces</li><li>Pipoca</li><li>Algodão-doce</li><li>Bolo de aniversário</li></ul>
   </div>
@@ -186,22 +186,24 @@ a{color:inherit}
 .pix{margin:14px clamp(16px,4vw,32px) 0;background:var(--wh);color:var(--ink);border-radius:18px;padding:20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
 .qr{width:168px;aspect-ratio:1;display:grid;place-items:center;border:2px solid #21102F1a;border-radius:12px;padding:6px;background:#fff}
 .qr svg{width:100%;height:auto;display:block}
-.pix h3{margin:0 0 4px;font-size:24px;color:var(--vio)}
+.pix h2{margin:0 0 4px;font-size:24px;color:var(--vio)}
 .pix p{margin:0 0 12px;font-size:15px}
 .code{font:12px/1.4 ui-monospace,monospace;background:#f1ecf8;border-radius:8px;padding:8px 10px;overflow-wrap:anywhere;max-height:3.2em;overflow:hidden;margin-bottom:10px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 18px;border-radius:99px;border:0;font:800 15px "Archivo",sans-serif;cursor:pointer;text-decoration:none;background:var(--vio);color:var(--wh)}
 .btn:focus-visible{outline:3px solid var(--pk);outline-offset:2px}
 .btn.alt{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.pixbtns{display:grid;gap:8px}
+.pixbtns .btn{width:100%}
 .ok{background:#1f9d5a!important}
 @media(max-width:480px){.pix{grid-template-columns:1fr;justify-items:center;text-align:center}}
 </style>
 <section class="pix" id="pix">
   <div class="qr" id="qr" aria-label="QR Code Pix"></div>
   <div>
-    <h3 class="disp">Pague com Pix</h3>
+    <h2 class="disp">Pague com Pix</h2>
     <p>Aponte a câmera do app do banco para o QR Code ou copie o código. O valor de R$ 50 já vai preenchido.</p>
     <div class="code" id="code"></div>
-    <div style="display:flex;flex-wrap:wrap;gap:8px">
+    <div class="pixbtns">
       <button class="btn" id="copyCode" type="button">Copiar Pix copia e cola</button>
       <button class="btn alt" id="copyKey" type="button">Copiar só a chave</button>
     </div>
@@ -221,10 +223,10 @@ a{color:inherit}
 </section>
 
 <style>
-.rsvp{margin:22px clamp(16px,4vw,32px) clamp(20px,5vw,32px);background:var(--pk);border-radius:18px;padding:20px;text-align:center}
+.rsvp{margin:22px clamp(16px,4vw,32px) clamp(20px,5vw,32px);background:var(--pk);border-radius:18px;padding:20px;text-align:center;background:var(--pk-d)}
 .rsvp b{display:block;font-size:clamp(24px,6vw,32px)}
 .rsvp p{margin:4px 0 14px;font-weight:600}
-.rsvp .btn{background:var(--wh);color:var(--pk)}
+.rsvp .btn{background:var(--wh);color:var(--pk-d)}
 </style>
 <section class="rsvp">
   <b class="disp">Confirme sua presença</b>
@@ -293,7 +295,7 @@ async function copy(text, btn){
   setTimeout(() => { btn.textContent = old; btn.classList.remove("ok"); }, 1800);
 }
 $("copyCode").addEventListener("click", e => copy(brcode, e.currentTarget));
-$("copyKey").addEventListener("click", e => copy(PIX.key, e.currentTarget));
+$("copyKey").addEventListener("click", e => copy(PIX.key.replace(/^\+55/, ""), e.currentTarget));
 }
 </script>
 </body>
